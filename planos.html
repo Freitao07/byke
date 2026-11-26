@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121A16">
+    <title>Planos — BYKE</title>
+    <link rel="icon" type="image/png" href="assets/BYKE-logo-sem-fundo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="detalhes.css?v=escolher-modelo-1">
+  </head>
+  <body class="detail-page">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <header class="header">
+      <a href="index.html" class="logo" aria-label="BYKE - início">
+        <img src="assets/BYKE-logo.png" width="691" height="197"
+          alt="BYKE — Build Your Keen Energy">
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <nav id="main-nav" class="nav" aria-label="Navegação principal">
+        <div class="nav-products">
+          <a href="bicicletas.html" class="products-toggle"
+            aria-expanded="false" aria-controls="products-panel">
+            Bicicletas
+          </a>
+        </div>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a class="btn btn-dark" href="planos.html" aria-current="page">
+          Planos
+        </a>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <section class="detail-hero">
+        <div class="detail-shell">
+          <a class="breadcrumb" href="index.html">Início</a>
+          <span class="breadcrumb" aria-hidden="true"> / Planos</span>
+          <p class="eyebrow">ALUGUEL POR ASSINATURA</p>
+          <h1>Sua BYKE por<br><em>3, 6 ou 12 meses.</em></h1>
+          <p class="detail-lead">
+            Conheça as opções de assinatura e encontre a duração que combina
+            com sua rotina. Escolha entre os planos trimestral, semestral e anual.
+          </p>
+          <a class="btn btn-green" href="#opcoes">Conhecer os planos ↗</a>
+        </div>
+      </section>
+      <section class="detail-shell detail-section" id="opcoes">
+        <div class="detail-heading">
+          <p class="eyebrow">COMPARE OS PLANOS</p>
+          <h2>Modelo, prazo e mensalidade.</h2>
+          <p>Escolha sua bike e o prazo da assinatura. Quanto maior o prazo, menor o preço por mês.</p>
+        </div>
+        <div class="detail-plan-controls">
+          <div class="detail-term-picker" role="radiogroup" aria-label="Duração da assinatura">
+            <input type="radio" name="plano" id="plano-trimestral" value="quarterly">
+            <label for="plano-trimestral">Trimestral</label>
+            <input type="radio" name="plano" id="plano-semestral" value="semiannual">
+            <label for="plano-semestral">Semestral</label>
+            <input type="radio" name="plano" id="plano-anual" value="annual" checked>
+            <label for="plano-anual">Anual</label>
+          </div>
+          <p class="detail-term-note" role="status"></p>
+        </div>
+        <div class="detail-plan-grid"></div>
+        <noscript><p>Ative o JavaScript para comparar os preços e simular a assinatura.</p></noscript>
+      </section>
+      <section class="detail-band">
+        <div class="detail-shell detail-section">
+          <div class="detail-heading">
+            <p class="eyebrow">COMO FUNCIONA</p>
+            <h2>Da escolha<br><em>ao primeiro passeio.</em></h2>
+          </div>
+          <div class="detail-steps">
+            <article>
+              <span class="eyebrow">01</span><h3>Escolha sua bicicleta</h3>
+              <p>Compare Marlin, Tuna e Whale na página de bicicletas e veja qual proposta combina com seus trajetos.</p>
+            </article>
+            <article>
+              <span class="eyebrow">02</span><h3>Defina a duração</h3>
+              <p>Escolha entre 3, 6 ou 12 meses e confira o valor mensal correspondente ao modelo.</p>
+            </article>
+            <article>
+              <span class="eyebrow">03</span><h3>Confira a simulação</h3>
+              <p>Revise sua escolha no simulador. Este protótipo demonstra a assinatura, sem efetuar cobrança ou reserva.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="detail-shell detail-section">
+        <div class="detail-heading">
+          <p class="eyebrow">DÚVIDAS FREQUENTES</p>
+          <h2>Antes de <em>começar.</em></h2>
+        </div>
+        <div class="detail-faq">
+          <details><summary>O que está incluído na assinatura?</summary>
+            <p>Bicicleta pessoal, carregador e equipe de suporte todos os dias do mês.</p>
+          </details>
+          <details><summary>Como funcionam os pagamentos?</summary>
+            <p>Pix, cartão, boleto ou parcerias com empresas.</p>
+          </details>
+          <details><summary>Posso renovar ou encerrar meu plano?</summary>
+            <p>Renovação e cancelamento sujeito a multa a qualquer momento.</p>
+          </details>
+        </div>
+      </section>
+      <section class="detail-bottom-cta">
+        <p class="eyebrow">O PRÓXIMO PASSO É SEU</p>
+        <h2>Qual é a sua <em>BYKE?</em></h2>
+        <a class="btn btn-green" href="bicicletas.html">Explorar modelos ↗</a>
+      </section>
+    </main>
+    <footer>
+      <a href="index.html" class="footer-logo" aria-label="BYKE - início">
+        <img src="assets/BYKE-logo-sem-fundo.png" width="2172" height="724"
+          alt="BYKE — Build Your Keen Energy">
+      </a>
+      <span>Projeto acadêmico · Conteúdo ilustrativo</span>
+      <a class="back-top" href="#conteudo">Voltar ao topo ↑</a>
+    </footer>
+    <div class="modal" id="modal" aria-hidden="true" inert>
+      <div class="modal-overlay" data-close></div>
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="close-modal" data-close aria-label="Fechar">×</button>
+        <div class="eyebrow">
+          SIMULADOR DE ASSINATURA
+        </div>
+        <h2 id="modal-title">Escolha seu plano</h2>
+        <p class="modal-sub">
+          Escolha a duração da assinatura e confira a mensalidade
+          da bicicleta selecionada.
+        </p>
+        <label for="model-select">Bicicleta</label>
+        <select id="model-select"></select>
+        <label for="term-select" class="term-label">Duração do plano</label>
+        <select id="term-select">
+          <option value="quarterly">3 meses — Trimestral</option>
+          <option value="semiannual">6 meses — Semestral</option>
+          <option value="annual" selected>12 meses — Anual</option>
+        </select>
+        <div class="summary">
+          <div>
+            <span>Plano</span>
+            <strong id="summary-plan">Assinatura anual</strong>
+          </div>
+          <div>
+            <span>Mensalidade ilustrativa</span>
+            <strong id="summary-price"></strong>
+          </div>
+          <div>
+            <span>Prazo</span>
+            <strong id="summary-term">12 meses</strong>
+          </div>
+        </div>
+        <button class="btn btn-green full" id="confirm">Concluir simulação</button>
+        <p class="modal-note">
+          Demonstração acadêmica, sem cobrança ou reserva.
+        </p>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="navegacao.js"></script>
+    <script src="catalogo.js?v=escolher-modelo-1"></script>
+    <script src="menu-bicicletas.js"></script>
+    <script src="planos.js?v=galeria-planos-2"></script>
+  </body>
+</html>
